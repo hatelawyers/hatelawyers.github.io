@@ -1,0 +1,30 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #eee2d6;
+  font-family: 'Comic Sans MS';
+}
+
+#container {
+  margin-top: 200px;
+  height: 100vh;
+  text-align: center;
+}
+
+p {
+  width: 75vw;
+  font-size: large;
+  margin-top: 50px;
+  line-height: 30px;
+}
+
+button {
+  height: 75px;
+  width: 300px;
+  border-radius: 10px;
+  font-family: 'Comic Sans MS';
+  font-size: larger;
+  background-color: #caa785;
+}
